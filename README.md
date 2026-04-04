@@ -3,7 +3,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?lines=Aspiring+Data+Scientist;Python+%7C+Pandas+%7C+EDA;Daily+Coding+Practice&center=true&width=500&height=50">
 </p>
-# Hi 👋, I'm Harsh Gautam
 
 💻 Aspiring Data Scientist  
 📊 Skilled in Python, Pandas, EDA  
@@ -20,11 +19,14 @@
 ---
 
 ## 🛠️ Languages & Tools
-- Python 🐍  
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,git,github" />
+</p>
+
 - Pandas 📊  
 - NumPy  
 - Excel  
-- Git & GitHub  
 
 ---
 

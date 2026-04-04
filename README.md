@@ -1,3 +1,8 @@
+<h1 align="center">Hi 👋, I'm Harsh Gautam</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Aspiring+Data+Scientist;Python+%7C+Pandas+%7C+EDA;Daily+Coding+Practice&center=true&width=500&height=50">
+</p>
 # Hi 👋, I'm Harsh Gautam
 
 💻 Aspiring Data Scientist  

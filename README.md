@@ -1,4 +1,40 @@
-## Hi there 👋
+# Hi 👋, I'm Harsh Gautam
+
+💻 Aspiring Data Scientist  
+📊 Skilled in Python, Pandas, EDA  
+🚀 Passionate about Data & Analytics  
+
+---
+
+## 🚀 About Me
+- 🔭 I’m currently learning Data Science  
+- 🌱 Working on real-world data projects  
+- 📈 Improving my Python & analysis skills  
+- ⚡ Daily coding practice  
+
+---
+
+## 🛠️ Languages & Tools
+- Python 🐍  
+- Pandas 📊  
+- NumPy  
+- Excel  
+- Git & GitHub  
+
+---
+
+## 📈 GitHub Stats
+![Harsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=HarshGautam286&show_icons=true&theme=tokyonight)
+
+---
+
+## 🔥 Streak Stats
+![GitHub Streak](https://streak-stats.demolab.com/?user=HarshGautam286&theme=tokyonight)
+
+---
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/harsh-gautam286
 
 <!--
 **HarshGautam286/HarshGautam286** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

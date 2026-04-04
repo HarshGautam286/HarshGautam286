@@ -36,8 +36,10 @@
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=HarshGautam286&show_icons=true&theme=tokyonight" />
 </p>
 
+## 📈 Most Used Languages
+
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=HarshGautam286&layout=compact&theme=tokyonight&langs_count=6" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=HarshGautam286&layout=donut&theme=tokyonight" />
 </p>
 
 ---

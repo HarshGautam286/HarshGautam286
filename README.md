@@ -30,13 +30,19 @@
 
 ---
 
-## 📈 GitHub Stats
-![Harsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=HarshGautam286&show_icons=true&theme=tokyonight)
+## 📊 GitHub Stats
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=HarshGautam286&show_icons=true&theme=tokyonight" />
+</p>
 
 ---
 
 ## 🔥 Streak Stats
-![GitHub Streak](https://streak-stats.demolab.com/?user=HarshGautam286&theme=tokyonight)
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=HarshGautam286&theme=tokyonight" />
+</p>
 
 ---
 

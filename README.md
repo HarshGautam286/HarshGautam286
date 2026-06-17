@@ -1,20 +1,25 @@
 <h1 align="center">Hi 👋, I'm Harsh Gautam</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Aspiring+Data+Scientist;Python+%7C+Pandas+%7C+EDA;Daily+Coding+Practice&center=true&width=500&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Aspiring+Data+Analyst+%26+Data+Scientist;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Data+Analytics+%7C+EDA+%7C+Visualization;Building+Real-World+Data+Projects&center=true&width=650&height=50">
 </p>
 
-💻 Aspiring Data Scientist  
-📊 Skilled in Python, Pandas, EDA  
-🚀 Passionate about Data & Analytics  
+📊 Aspiring Data Analyst & Data Scientist
+
+🐍 Skilled in Python, SQL, Excel, Power BI, Pandas & NumPy
+
+🚀 Passionate about Data Analytics, Machine Learning & Business Insights
 
 ---
 
 ## 🚀 About Me
-- 🔭 I’m currently learning Data Science  
-- 🌱 Working on real-world data projects  
-- 📈 Improving my Python & analysis skills  
-- ⚡ Daily coding practice  
+- 📊 Building Real-World Data Analytics & Data Science Projects
+- 🐍 Skilled in Python, SQL, Excel, Power BI, Pandas & NumPy
+- 📈 Experienced in Data Cleaning, EDA & Data Visualization
+- 🤖 Exploring Machine Learning & Predictive Analytics
+- 🔍 Transforming Raw Data into Meaningful Insights
+- 📚 Continuously Learning and Improving Analytical Skills
+- 🚀 Open to Data Analyst and Data Science Opportunities
 
 ---
 

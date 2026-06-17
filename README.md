@@ -21,26 +21,18 @@
 ## 🛠️ Languages & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,git,github" />
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
 </p>
  
-- Python 🐍
-- Pandas 📊
-- NumPy 🔢
-- SQL 🗄️
-- MySQL 🐬
-- Power BI 📈
-- Excel 📑
-- Data Cleaning 🧹
-- Data Analysis 🔍
-- EDA 📉
-- Data Visualization 📊
-- Statistics 📐
-- Matplotlib 📈
-- Seaborn 🎨
-- Git 🌿
-- GitHub 🚀
-- Jupyter Notebook 📓
+- 🐍 Python
+- 🗄️ SQL & MySQL
+- 📊 Power BI
+- 📑 Excel
+- 📈 Pandas & NumPy
+- 🔍 Data Analysis & EDA
+- 📉 Data Visualization
+- 📐 Statistics
+- 🌿 Git & GitHub
 ---
 
 ## 📊 GitHub Stats

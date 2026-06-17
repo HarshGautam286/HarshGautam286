@@ -26,18 +26,26 @@
 ## 🛠️ Languages & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,anaconda" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
  
 - 🐍 Python
 - 🗄️ SQL & MySQL
 - 📊 Power BI
-- 📑 Excel
+- 📑 Microsoft Excel
 - 📈 Pandas & NumPy
 - 🔍 Data Analysis & EDA
 - 📉 Data Visualization
 - 📐 Statistics
 - 🌿 Git & GitHub
+- 📓 Jupyter Notebook
 ---
 
 ## 📊 GitHub Stats

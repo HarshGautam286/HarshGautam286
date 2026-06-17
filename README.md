@@ -62,8 +62,11 @@
 
 ---
 
-## 📫 Connect with me
-- LinkedIn: https://www.linkedin.com/in/harsh-gautam286
+## 📫 Connect with Me
+
+💼 LinkedIn: www.linkedin.com/in/harsh-gautam286
+
+📧 Email: harshgautam286@gmail.com
 
 <!--
 **HarshGautam286/HarshGautam286** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

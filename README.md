@@ -23,11 +23,24 @@
 <p>
 <img src="https://skillicons.dev/icons?i=python,git,github" />
 </p>
-
-- Pandas 📊  
-- NumPy  
-- Excel  
-
+ 
+- Python 🐍
+- Pandas 📊
+- NumPy 🔢
+- SQL 🗄️
+- MySQL 🐬
+- Power BI 📈
+- Excel 📑
+- Data Cleaning 🧹
+- Data Analysis 🔍
+- EDA 📉
+- Data Visualization 📊
+- Statistics 📐
+- Matplotlib 📈
+- Seaborn 🎨
+- Git 🌿
+- GitHub 🚀
+- Jupyter Notebook 📓
 ---
 
 ## 📊 GitHub Stats
